@@ -1,0 +1,31 @@
+# ## Core directories
+bin/
+obj/
+node_modules/
+dist/
+build/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ## OS files
+.DS_Store
+Thumbs.db
+
+# ## Local environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ## Git and system directories
+.gemini/
+.agents/
+.system_generated/
+logs/
+*.log
